@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="mr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F7F0E3">
+    <meta name="description" content="मंगल हिंदू विवाहसोहळ्यास सहकुटुंब सादर आमंत्रण.">
+    <title>मंगल विवाह आमंत्रण</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=6">
+    <script src="script.js?v=6" defer></script>
+  </head>
+  <body>
+    <div class="paper-grain" aria-hidden="true"></div>
+    <section class="opening" id="opening" role="dialog" aria-modal="true" aria-labelledby="opening-title">
+      <div class="opening-frame">
+        <svg class="opening-border-draw" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M .5 .5 H 99.5 V 99.5 H .5 Z" pathLength="100"></path>
+        </svg>
+        <div class="opening-petals" aria-hidden="true">
+          <span>✿</span><span>❋</span><span>✿</span><span>❋</span>
+        </div>
+        <span class="opening-flower flower-left" aria-hidden="true">❋</span>
+        <span class="opening-flower flower-right" aria-hidden="true">❋</span>
+        <span class="opening-diya diya-left" aria-hidden="true"></span>
+        <span class="opening-diya diya-right" aria-hidden="true"></span>
+        <div class="opening-om" aria-hidden="true">ॐ<span class="om-particles" id="om-particles"></span></div>
+        <p class="opening-shloka" lang="sa">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+        <span class="tiny-rule" aria-hidden="true"></span>
+        <h1 id="opening-title" class="opening-title" lang="mr">शुभ विवाह</h1>
+        <p class="opening-subtitle">प्रेम, भक्ती आणि सहजीवनाचा मंगल सोहळा</p>
+        <button class="button button-gold" id="enter-invitation" type="button">
+          <span>आमंत्रण उघडा</span><span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+    <div class="floating-petals" aria-hidden="true">
+      <span>✿</span><span>❋</span><span>✿</span><span>❋</span><span>✿</span>
+    </div>
+
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#top" id="wordmark-names" aria-label="मुख्यपृष्ठ"></a>
+      <nav class="main-nav" aria-label="मुख्य नेव्हिगेशन">
+        <a href="#wedding-cover">विवाह आमंत्रण</a>
+        <a href="#save-date">विवाह दिनांक</a>
+        <a href="#celebrations">मंगल सोहळे</a>
+        <a href="#thank-you">आभार</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="wedding-cover" aria-labelledby="hero-title">
+        <div class="hero-arch arch-outline" aria-hidden="true"></div>
+        <div class="hero-arch arch-inner" aria-hidden="true"></div>
+        <div class="hero-mandala" aria-hidden="true">✺</div>
+        <div class="hero-copy reveal">
+          <p class="hero-devanagari" lang="mr">शुभ विवाह</p>
+          <h1 id="hero-title"><span id="groom-name"></span><span class="ampersand" aria-label="आणि">❤️</span><span id="bride-name"></span></h1>
+          <p class="hero-invite">दोन मने, एक पवित्र नाते.<br>आमच्या नव्या प्रवासाच्या मंगल क्षणी आपली उपस्थिती प्रार्थनीय आहे.</p>
+          <a class="text-link" href="#save-date">मंगल सोहळ्यात सहभागी व्हा <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art reveal">
+          <span class="mandap-glow" aria-hidden="true"></span>
+          <img class="hero-image" src="wedding-cover.png" alt="भगवान शिव आणि माता पार्वती यांच्या विवाहातील आशीर्वादमय दृश्य">
+          <span class="mandap-light light-one" aria-hidden="true">✦</span>
+          <span class="mandap-light light-two" aria-hidden="true">✦</span>
+          <span class="mandap-light light-three" aria-hidden="true">✦</span>
+        </div>
+        <div class="hero-bottom-note"><span>॥ श्री गणेशाय नमः ॥</span><span>मंगल सोहळ्याची माहिती पाहा</span></div>
+      </section>
+
+      <section class="save-date section-shell" id="save-date" aria-labelledby="save-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">मनात जपून ठेवण्याचा दिवस</p>
+          <h2 id="save-title">तारीख <em>लक्षात ठेवा</em></h2>
+          <p id="save-date-summary">आमच्या नव्या प्रवासाची मंगल सुरुवात होईल.</p>
+        </div>
+        <div class="date-layout reveal">
+          <div class="date-info">
+            <div class="calendar-card">
+              <span class="calendar-top" id="calendar-month"></span>
+              <span class="calendar-ornament" aria-hidden="true">✤</span>
+              <span class="calendar-day" id="calendar-day"></span>
+              <span class="calendar-weekday" id="calendar-weekday"></span>
+              <span class="calendar-year" id="calendar-year"></span>
+              <span class="calendar-ring ring-one"></span><span class="calendar-ring ring-two"></span>
+            </div>
+            <div class="countdown-wrap">
+              <p class="eyebrow">मंगल क्षणासाठी उरलेला वेळ</p>
+              <div class="countdown" aria-label="विवाहसोहळ्यापर्यंतची उलटगणती">
+                <div><span class="countdown-number" id="days">—</span><small>दिवस</small></div><b>:</b>
+                <div><span class="countdown-number" id="hours">—</span><small>तास</small></div><b>:</b>
+                <div><span class="countdown-number" id="minutes">—</span><small>मिनिटे</small></div><b>:</b>
+                <div><span class="countdown-number" id="seconds">—</span><small>सेकंद</small></div>
+              </div>
+              <p class="countdown-note" id="countdown-note">आमच्या मंगल मिलनाच्या क्षणाची आम्ही आतुरतेने वाट पाहत आहोत.</p>
+            </div>
+          </div>
+          <div class="date-photo-gallery reveal" id="couple-gallery" role="group" aria-label="भूषण आणि जयश्री यांची छायाचित्रे">
+            <div class="date-photo-frame">
+              <img class="date-photo" id="save-date-couple-photo" src="assets/images/bhushan-sonali-cover.jpeg" width="1040" height="1560" loading="lazy" decoding="async" alt="भूषण आणि जयश्री यांचे एकत्रित छायाचित्र">
+            </div>
+            <div class="date-photo-thumbnails" id="couple-gallery-thumbnails"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="celebrations section-shell" id="celebrations" aria-labelledby="celebrations-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">हळदीचा आनंद आणि विवाहाचे मंगल क्षण</p>
+          <h2 id="celebrations-title">मंगल <em>सोहळे</em></h2>
+          <p>या दोन्ही मंगल प्रसंगी आपली उपस्थिती प्रार्थनीय आहे.</p>
+        </div>
+        <div class="event-grid" id="event-grid"></div>
+      </section>
+
+      <section class="thank-you section-shell" id="thank-you" aria-labelledby="thank-title">
+        <div class="thank-petals reveal" aria-hidden="true"><span>✿</span><span>❋</span><span>✿</span><span>✿</span><span>❋</span></div>
+        <div class="thank-content reveal">
+          <span class="thank-lotus" aria-hidden="true">❋</span>
+          <p class="eyebrow">आपल्या भेटीच्या प्रतीक्षेत</p>
+          <h2 id="thank-title">आपली उपस्थिती<br>आमच्यासाठी <em>अनमोल आशीर्वाद आहे.</em></h2>
+          <p>आपल्यासोबत हे मंगल क्षण साजरे करण्याची आम्हाला आतुरता आहे.<br>सप्रेम, <span id="signoff-names"></span></p>
+          <div class="thank-actions">
+            <button class="button button-gold" id="replay-button" type="button">आमंत्रण पुन्हा पाहा <span aria-hidden="true">↺</span></button>
+          </div>
+          <button class="close-invitation" id="close-button" type="button">आमंत्रण बंद करा</button>
+        </div>
+      </section>
+    </main>
+    <audio id="wedding-song" src="assets/music/wedding-song.mp3" preload="metadata" loop></audio>
+    <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="संगीत बंद आहे">
+      <span class="music-toggle-icon" aria-hidden="true">🔇</span>
+      <span class="music-toggle-label">संगीत बंद आहे</span>
+    </button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
